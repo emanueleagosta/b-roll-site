@@ -1,0 +1,123 @@
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../fonts/hanken-grotesk.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  --raised: #1c2125;
+  --green-light: #38d996;
+  --chapter-in: 560ms;
+  --paper: #080a0c;
+  --surface: #101316;
+  --ink: #f5f5f7;
+  --body: #c4c9cf;
+  --muted: #a7afb6;
+  --line: #30363a;
+  --cinema: #050608;
+  --brand: #00ad66;
+  --link: var(--green-light);
+  --focus: #91caff;
+  --font: "Hanken Grotesk", system-ui, sans-serif;
+  --display: clamp(2.75rem, 1.15rem + 4.65vw, 5.5rem);
+  --heading: clamp(2.25rem, 1.4rem + 2.65vw, 3.875rem);
+  --copy: clamp(1.125rem, 1rem + .35vw, 1.3125rem);
+  --small: .9375rem;
+  --medium: 550;
+  --bold: 740;
+  --tight: -.052em;
+  --leading: 1.045;
+  --gap: clamp(1rem, 1.65vw, 1.625rem);
+  --space: clamp(2rem, 4vw, 4rem);
+  --chapter: clamp(4rem, 2rem + 6vw, 8rem);
+  --width: 80rem;
+  --measure: 42rem;
+  --gutter: clamp(1.125rem, 5.5vw, 5rem);
+  --radius: clamp(.625rem, 1vw, 1rem);
+  --round: 3rem;
+  --shadow: 0 1.2rem 2rem -.8rem rgb(0 0 0 / 55%), 0 .25rem .4rem rgb(0 0 0 / 38%);
+  --press: 120ms;
+  --switch: 340ms;
+  --ease: cubic-bezier(.2, .75, .25, 1);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+html {
+  scroll-padding-block-start: 1.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 var(--copy)/1.48 var(--font);
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, p, figure, fieldset { margin: 0; }
+h1, h2 {
+  font-weight: var(--bold);
+  font-size: var(--heading);
+  line-height: var(--leading);
+  letter-spacing: var(--tight);
+  text-wrap: balance;
+}
+h1 { font-size: var(--display); }
+p { color: var(--body); text-wrap: pretty; }
+h2 + p { margin-block-start: 1.15em; }
+p + a, details + a { display: inline-block; margin-block-start: 1em; }
+a {
+  transition: color var(--press) var(--ease);
+  color: var(--link);
+  text-decoration-thickness: .065em;
+  text-underline-offset: .17em;
+  font-weight: 600;
+}
+button, input { font: inherit; color: inherit; }
+a, button, summary, label { touch-action: manipulation; }
+button, summary, label { cursor: pointer; }
+img { display: block; max-width: 100%; height: auto; }
+figcaption {
+  font-size: 1rem;
+  font-weight: var(--medium);
+  color: var(--muted);
+  text-align: center;
+  margin-block-start: 1.15rem;
+}
+.wrap {
+  width: min(100% - 2 * max(var(--gutter), env(safe-area-inset-left), env(safe-area-inset-right)), var(--width));
+  margin-inline: auto;
+}
+.sr, .skip:not(:focus) {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus {
+  position: fixed;
+  inset: max(1rem, env(safe-area-inset-top)) auto auto max(1rem, env(safe-area-inset-left));
+  padding: .6rem 1rem;
+  z-index: 3;
+  background: var(--paper);
+}
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+[tabindex="-1"]:focus { outline: none; }
+[hidden] { display: none !important; }
+@media (hover: hover) and (pointer: fine) {
+  a:hover { text-decoration-thickness: .12em; }
+}
+@media (prefers-contrast: more) {
+  :root { --body: #fff; --muted: #eee; --link: #80ffc1; --line: #686868; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --switch: 0s; --press: 0s; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

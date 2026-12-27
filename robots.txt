@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emanueleagosta.github.io/b-roll-site/sitemap.xml
