@@ -13,8 +13,8 @@
   <link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/home.css">
-  <script src="assets/js/showcase.js" defer></script>
+  <link rel="stylesheet" href="assets/css/home.css?v=20261228c">
+  <script src="assets/js/showcase.js?v=20261228c" defer></script>
   <script src="assets/js/navigation.js" defer></script>
   <meta name="theme-color" content="#080a0c">
   <link rel="icon" sizes="32x32" type="image/png" href="/b-roll-site/assets/icons/icon-32.png">
@@ -39,7 +39,7 @@
   "name": "B.Roll: Movie and TV Tracker",
   "alternateName": "B.Roll",
   "identifier": "6751709573",
-  "description": "Save movies for later and see which episode comes next.",
+  "description": "Save movies and TV shows for later. See which episode comes next.",
   "applicationCategory": "EntertainmentApplication",
   "operatingSystem": [
     "iOS 18.0 or later",
@@ -90,9 +90,9 @@
       <div class="links" id="links">
         <a href="#watchlist">Features</a>
         <a href="#faq">FAQ</a>
-        <a href="support/">Support</a>
+        <a href="support/" target="_blank" rel="noopener">Support</a>
       </div>
-      <a class="action" href="https://apps.apple.com/app/id6751709573">Download</a>
+      <a class="action" href="https://apps.apple.com/app/id6751709573" target="_blank" rel="noopener">Download</a>
     </nav>
   </header>
 
@@ -100,11 +100,11 @@
     <section class="wrap hero" id="hero" aria-labelledby="title">
       <div class="intro">
         <h1 id="title">Keep track of movies and <span>TV shows</span></h1>
-        <p class="lead">Save movies for later and see which episode comes next.</p>
+        <p class="lead">Save movies and TV shows for later. See which episode comes next.</p>
         <div class="get">
-          <a class="badge" href="https://apps.apple.com/app/id6751709573"><img src="assets/badges/app-store.svg" width="156" height="52" alt="Download on the App Store"></a>
+          <a class="badge" href="https://apps.apple.com/app/id6751709573" target="_blank" rel="noopener"><img src="assets/badges/app-store.svg" width="156" height="52" alt="Download on the App Store"></a>
         </div>
-        <p class="import"><a href="support/#imports">Import your history from TV Time or Trakt <span aria-hidden="true">→</span></a></p>
+        <p class="import"><a href="support/#imports" target="_blank" rel="noopener">Import your history from TV Time or Trakt <span aria-hidden="true">→</span></a></p>
       </div>
       <div class="stage">
         <img src="assets/images/library/oppenheimer.webp" width="334" height="501" alt="" class="wing" fetchpriority="low">
@@ -175,22 +175,18 @@
           </div>
         </div>
       </div>
-      <div class="wrap">
-        <button class="playback" type="button" aria-controls="poster-strip" hidden>Pause posters</button>
-      </div>
       <div class="wrap story reverse">
         <div>
-          <h2 id="list-title">From Explore to Seen</h2>
-          <p>Find a movie in Explore. Open its details to save it to your watchlist. Once you’ve watched it, mark it as seen.</p>
+          <h2 id="list-title">Save movies and TV shows for later</h2>
+          <p>Tap a movie or TV show to read the synopsis and see who’s in it. Add it to your watchlist so it’s easy to find when you’re ready to watch.</p>
         </div>
         <div class="showcase movies">
           <fieldset hidden>
             <legend class="sr">Movie library examples</legend>
             <div class="options">
-              <label><input type="radio" name="movies" value="0"><span>Explore</span></label>
-              <label><input type="radio" name="movies" value="1" checked><span>Details</span></label>
+              <label><input type="radio" name="movies" value="0" checked><span>Explore</span></label>
+              <label><input type="radio" name="movies" value="1"><span>Details</span></label>
               <label><input type="radio" name="movies" value="2"><span>Watchlist</span></label>
-              <label><input type="radio" name="movies" value="3"><span>Seen</span></label>
             </div>
           </fieldset>
           <div class="panels">
@@ -215,13 +211,6 @@
               </div>
               <figcaption>Watchlist</figcaption>
             </figure>
-            <figure>
-              <div class="frame phone">
-                <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
-                <img src="assets/images/features/knight.webp" width="560" height="1218" alt="The Dark Knight marked as seen." loading="lazy">
-              </div>
-              <figcaption>Seen</figcaption>
-            </figure>
           </div>
         </div>
       </div>
@@ -230,7 +219,7 @@
     <section class="wrap chapter story" id="watch-next" aria-labelledby="watch-next-title">
       <div>
         <h2 id="watch-next-title">Know where you left off</h2>
-        <p>Mark each episode as you finish it. When you come back, you’ll see which episode is next for each show as soon as it’s available.</p>
+        <p>Mark episodes as you watch them and B.Roll shows you what’s next for each series. Turn on notifications to get a heads-up when new episodes come out.</p>
       </div>
       <div class="pair" tabindex="0" role="group" aria-label="Watch Next screenshots">
         <div class="frame phone">
@@ -260,14 +249,14 @@
         <div>
           <h2 id="assistant-title">Find a movie for tonight</h2>
           <p>Choose a genre and how much time you have. B.Roll searches TMDB online and checks the results against your library. Apple Intelligence can rank the matches on your device.</p>
-          <a href="support/#assistant">How Assistant works</a>
+          <a href="support/#assistant" target="_blank" rel="noopener">How Assistant works</a>
           <p class="note">Assistant works without Apple Intelligence. Ranking requires a compatible device with iOS 27 or iPadOS 27 or later and an available model that supports your language.</p>
         </div>
         <div class="frame phone demo">
           <video autoplay loop muted playsinline disablepictureinpicture width="600" height="1304"
                  poster="assets/images/features/assistant-preview.webp" src="assets/video/assistant.mp4"
                  aria-label="Assistant demo showing how to select movie preferences and find matches">
-            <a href="assets/video/assistant.mp4">Watch the Assistant demo</a>
+            <a href="assets/video/assistant.mp4" target="_blank" rel="noopener">Watch the Assistant demo</a>
           </video>
         </div>
       </section>
@@ -297,7 +286,7 @@
                 </div>
                 <div class="frame phone">
                   <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
-                  <img src="assets/images/features/batman-details.webp" width="520" height="1131" alt="The Batman movie details." loading="lazy">
+                  <img src="assets/images/features/knight.webp" width="560" height="1218" alt="Movie details for The Dark Knight." loading="lazy">
                 </div>
                 <div class="frame phone">
                   <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
@@ -334,9 +323,9 @@
     <section class="wrap chapter story reverse" id="widgets" aria-labelledby="widgets-title">
       <div>
         <h2 id="widgets-title">Your watchlist on the Home Screen</h2>
-        <p>See which episode comes next with Watch Next, or browse saved movies in the Movie Watchlist widget. For a surprise, ask Siri to pick something from your watchlist.</p>
+        <p>Add a widget to your Home Screen to see your next episode or browse movies you’ve saved. For a surprise, ask Siri to pick something from your watchlist.</p>
         <p class="note">Siri shortcuts require iOS 26 or iPadOS 26 or later. Availability varies by language and settings.</p>
-        <a href="support/#widgets">Widgets and shortcuts</a>
+        <a href="support/#widgets" target="_blank" rel="noopener">Widgets and shortcuts</a>
       </div>
       <div class="frame phone">
         <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
@@ -348,7 +337,7 @@
       <div>
         <h2 id="accessibility-title">Accessibility in B.Roll</h2>
         <p>Use Dynamic Type to enlarge text and Reduce Transparency to make navigation easier to read. Turn on Reduce Motion to limit animations. VoiceOver reads screen content aloud, and Voice Control lets you navigate by speaking.</p>
-        <p class="note">Available in nine languages. <a href="support/#languages">See all languages</a></p>
+        <p class="note">Available in nine languages. <a href="support/#languages" target="_blank" rel="noopener">See all languages</a></p>
       </div>
       <div class="showcase reading">
         <fieldset hidden>
@@ -384,11 +373,11 @@
         </details>
         <details>
           <summary>Can I watch movies and TV shows in B.Roll?</summary>
-          <p>No. B.Roll helps you decide what to watch and keep track of what you’ve seen. Open your streaming service to watch.</p>
+          <p>No. B.Roll helps you decide what to watch and keep track of what you’ve watched. Open your streaming service to watch.</p>
         </details>
         <details>
           <summary>Which devices are supported?</summary>
-          <p>B.Roll works on iPhone, including iPhone Duo, with iOS 18 or later, and on iPad with iPadOS 18 or later. <a href="https://apps.apple.com/app/id6751709573">Check compatibility on the App Store</a></p>
+          <p>B.Roll works on iPhone, including iPhone Duo, with iOS 18 or later, and on iPad with iPadOS 18 or later. <a href="https://apps.apple.com/app/id6751709573" target="_blank" rel="noopener">Check compatibility on the App Store</a></p>
         </details>
         <details>
           <summary>Can I see where something is streaming?</summary>
@@ -396,9 +385,9 @@
         </details>
         <details id="privacy">
           <summary>How is my data handled?</summary>
-          <p>You don’t need a B.Roll account. It stores your library on your device and can sync it through iCloud. It also makes online requests for information such as search results and posters. <a href="privacy/">Read the privacy policy</a></p>
+          <p>You don’t need a B.Roll account. It stores your library on your device and can sync it through iCloud. It also makes online requests for information such as search results and posters. <a href="privacy/" target="_blank" rel="noopener">Read the privacy policy</a></p>
         </details>
-        <a href="support/">Visit Support</a>
+        <a href="support/" target="_blank" rel="noopener">Visit Support</a>
       </div>
     </section>
 
@@ -410,27 +399,20 @@
         <a href="./" aria-label="B.Roll home"><img src="assets/icons/b-roll-256.webp" width="64" height="64" loading="lazy" alt=""></a>
         <div>
           <h2>About</h2>
-          <a id="download" href="https://apps.apple.com/app/id6751709573">App Store</a>
-          <a href="https://emanueleagosta.github.io/portfolio/">Emanuele Agosta</a>
+          <a id="download" href="https://apps.apple.com/app/id6751709573" target="_blank" rel="noopener">App Store</a>
+          <a href="https://emanueleagosta.github.io/portfolio/" target="_blank" rel="noopener">Emanuele Agosta</a>
         </div>
         <div>
           <h2>Support</h2>
-          <a href="support/">Help center</a>
-          <a href="support/#contact">Contact</a>
+          <a href="support/" target="_blank" rel="noopener">Help center</a>
+          <a href="support/#contact" target="_blank" rel="noopener">Contact</a>
         </div>
         <div>
           <h2>Privacy &amp; credits</h2>
-          <a href="privacy/">Privacy policy</a>
-          <a href="#credits">Data sources</a>
+          <a href="privacy/" target="_blank" rel="noopener">Privacy policy</a>
+          <a href="support/#catalog" target="_blank" rel="noopener">Data sources</a>
         </div>
       </nav>
-      <div id="credits" tabindex="-1">
-        <img src="assets/badges/tmdb.svg" width="100" height="13" loading="lazy" alt="TMDB">
-        <div>
-          <p>Movie and TV information and artwork from TMDB. Streaming availability from JustWatch via TMDB.</p>
-          <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-        </div>
-      </div>
       <p class="copyright">© 2026 Emanuele Agosta. All rights reserved.</p>
     </div>
   </footer>

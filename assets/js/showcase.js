@@ -97,67 +97,15 @@ if ('IntersectionObserver' in window) {
 
 // Keep native swiping, scroll bars and keyboard scrolling when motion is off.
 const strip = document.querySelector('.strip');
-const playback = document.querySelector('.playback');
-
-if (strip && playback && 'IntersectionObserver' in window) {
+if (strip) {
   const track = strip.querySelector('.track');
-  const posters = track.firstElementChild;
-  const duplicate = posters.cloneNode(true);
-  duplicate.setAttribute('aria-hidden', 'true');
-  let visible = false;
-  let paused = false;
-  let offset = 0;
-  let lastTime = 0;
-  let request = 0;
-
-  function advance(time) {
-    const elapsed = Math.min(64, time - lastTime);
-    lastTime = time;
-    offset += elapsed * (strip.clientWidth < 680 ? .014 : .022);
-    if (offset >= posters.offsetWidth) offset %= posters.offsetWidth;
-    strip.scrollLeft = offset;
-    request = requestAnimationFrame(advance);
-  }
+  const copy = track.firstElementChild.cloneNode(true);
+  copy.setAttribute('aria-hidden', 'true');
 
   function syncReel() {
-    cancelAnimationFrame(request);
-    playback.hidden = !motion.matches;
-    playback.classList.toggle('paused', paused);
-    playback.textContent = paused ? 'Play posters' : 'Pause posters';
-    if (!motion.matches) {
-      duplicate.remove();
-      strip.classList.remove('enhanced');
-      return;
-    }
-    if (!duplicate.isConnected) track.append(duplicate);
-    strip.classList.add('enhanced');
-    if (!visible || paused || document.hidden) return;
-    offset = strip.scrollLeft;
-    lastTime = performance.now();
-    request = requestAnimationFrame(advance);
+    if (motion.matches) track.append(copy);
+    else copy.remove();
   }
-
-  function pause() {
-    paused = true;
-    syncReel();
-  }
-
-  playback.addEventListener('click', () => {
-    paused = !paused;
-    syncReel();
-  });
-  strip.addEventListener('wheel', event => {
-    if (event.deltaX) pause();
-  }, { passive: true });
-  strip.addEventListener('keydown', event => {
-    if (['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) pause();
-  });
-  document.addEventListener('visibilitychange', syncReel);
   motion.addEventListener('change', syncReel);
-  const visibility = new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
-    syncReel();
-  });
-  visibility.observe(strip);
   syncReel();
 }

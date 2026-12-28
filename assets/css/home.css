@@ -282,7 +282,11 @@ body {
   direction: ltr;
   mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent);
 }
-.strip.enhanced { scrollbar-width: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .track:has(.reel + .reel) { animation: posters 68s linear infinite; }
+  .strip:focus-within .track, .strip:active .track { animation-play-state: paused; }
+  @keyframes posters { to { transform: translateX(-50%); } }
+}
 .strip:focus-visible { outline-offset: -4px; mask-image: none; }
 .track, .reel { display: flex; align-items: center; }
 .track { width: max-content; }
@@ -305,27 +309,6 @@ body {
 .reel picture:nth-child(even) { rotate: 2deg; translate: 0 .45rem; }
 .reel picture:nth-child(3n) { rotate: -.65deg; }
 .reel picture:nth-child(5n) { rotate: 3deg; }
-.playback {
-  display: flex;
-  align-items: center;
-  margin-inline-start: auto;
-  padding: .55rem;
-  min-height: 2.75rem;
-  color: var(--body);
-  background: transparent;
-  border: none;
-  gap: .65rem;
-  font-size: .9rem;
-  font-weight: 600;
-}
-.playback::before {
-  content: "";
-  inline-size: .7rem;
-  block-size: .875rem;
-  border-inline: .23rem solid currentColor;
-}
-.playback.paused::before { border: .45rem solid transparent; border-inline-start: .72rem solid currentColor; border-inline-end: none; }
-.playback:hover { color: var(--link); }
 #watchlist .story { padding-block: calc(var(--chapter) * .55) var(--chapter); }
 .movies { justify-items: center; }
 .movies.interactive figure[inert] { display: none; }
@@ -463,7 +446,6 @@ main { overflow-x: clip; }
 }
 #faq { text-align: start; border-top: 1px solid var(--line); }
 #faq h2 { font-size: clamp(1.75rem, 1.2rem + 1.7vw, 2.65rem); margin-bottom: 1.5rem; }
-#faq > div > a { font-size: 1rem; }
 @media (min-width: 55rem) {
   #faq {
     display: grid;
@@ -537,19 +519,18 @@ main { overflow-x: clip; }
 .footer-links a { padding-block: .2rem; color: var(--body); text-decoration: none; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
 #footer { background: var(--paper); }
-#credits {
-  border-top: 0;
-  padding-block-start: 0;
-  justify-content: flex-start;
-  align-items: flex-start;
-  font-size: .75rem;
-  gap: .75rem;
+.copyright {
+  margin-inline-start: calc(25% + .25rem);
+  text-align: start;
+  font-size: .8125rem;
 }
-#credits p + p { margin-block-start: .25rem; }
-#credits img { width: 3.75rem; margin-top: .3rem; }
-#credits div { max-width: 88ch; }
-.copyright { text-align: center; font-size: .8125rem; }
 @media (max-width: 42rem) {
   .footer-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #credits { flex-direction: column; }
+  .copyright { margin-inline-start: 0; }
+}
+
+main :is(.story, #faq, .import) a, .footer-links a {
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.5;
 }
