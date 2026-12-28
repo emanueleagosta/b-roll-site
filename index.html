@@ -85,7 +85,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <nav class="wrap navigation" aria-label="Main">
-      <a class="brand" href="./"><img src="assets/icons/b-roll-96.webp" alt="" width="44" height="44">B.Roll</a>
+      <a class="brand" href="./"><img src="assets/icons/b-roll-96.webp" alt="" width="32" height="32">B.Roll</a>
       <button class="menu" type="button" aria-expanded="false" aria-controls="links" hidden>Menu</button>
       <div class="links" id="links">
         <a href="#watchlist">Features</a>
@@ -102,84 +102,147 @@
         <h1 id="title">Keep track of movies and <span>TV shows</span></h1>
         <p class="lead">Save movies for later and see which episode comes next.</p>
         <div class="get">
-          <a class="badge" href="https://apps.apple.com/app/id6751709573"><img src="assets/badges/app-store.svg" width="174" height="58" alt="Download on the App Store"></a>
-          <p>For iPhone, iPhone Duo and iPad. <small>Requires iOS 18 or iPadOS 18 or later.</small></p>
+          <a class="badge" href="https://apps.apple.com/app/id6751709573"><img src="assets/badges/app-store.svg" width="156" height="52" alt="Download on the App Store"></a>
         </div>
-        <p class="import"><span>Already using TV Time or Trakt?</span> <a href="support/#imports">Bring your viewing history with you</a>.</p>
+        <p class="import"><a href="support/#imports">Import your history from TV Time or Trakt <span aria-hidden="true">→</span></a></p>
       </div>
-      <picture class="frame hero-device">
-        <source media="(min-width: 62rem)" width="760" height="535"
-                srcset="assets/images/devices/open-760.webp 760w, assets/images/devices/open-1440.webp 1440w, assets/images/devices/open-2080.webp 2080w"
-                sizes="(min-width: 90rem) 41rem, 46vw">
-        <img src="assets/images/devices/folded-400.webp"
-               srcset="assets/images/devices/folded-400.webp 400w, assets/images/devices/folded-760.webp 760w, assets/images/devices/folded-1080.webp 1080w"
-               sizes="(min-width: 42rem) min(37vw, 20.5rem), min(79vw, 18.625rem)" width="400" height="582" alt="Saved movies on iPhone Duo." fetchpriority="high">
-      </picture>
+      <div class="stage">
+        <img src="assets/images/library/oppenheimer.webp" width="334" height="501" alt="" class="wing" fetchpriority="low">
+        <img src="assets/images/library/interstellar.webp" width="334" height="501" alt="" class="wing" fetchpriority="low">
+        <div class="frame phone hero-device">
+          <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel">
+          <img src="assets/images/features/explore.webp" width="780" height="1696" alt="Browse movies and TV shows in Explore." srcset="assets/images/features/explore-390.webp 390w, assets/images/features/explore-600.webp 600w, assets/images/features/explore.webp 780w" sizes="(max-width: 43rem) min(54vw, 12.5rem), (max-width: 64rem) 23vw, 17.5rem" fetchpriority="high">
+        </div>
+      </div>
     </section>
 
     <section id="watchlist" aria-labelledby="list-title">
-      <div class="showcase library">
-        <div class="panels">
-          <figure>
-            <div class="reel">
-              <img src="assets/images/library/dune.webp" width="334" height="501" alt="Dune" loading="lazy" decoding="async">
-              <img src="assets/images/library/oppenheimer.webp" width="334" height="501" alt="Oppenheimer" loading="lazy" decoding="async">
-              <img src="assets/images/library/coco.webp" width="334" height="501" alt="Coco" loading="lazy" decoding="async">
-              <img src="assets/images/library/dune-part-two.webp" width="334" height="501" alt="Dune: Part Two" loading="lazy" decoding="async">
-              <img src="assets/images/library/blade-runner.webp" width="312" height="468" alt="Blade Runner 2049" loading="lazy" decoding="async">
-              <img src="assets/images/library/spider-verse.webp" width="334" height="501" alt="Spider-Man: Across the Spider-Verse" loading="lazy" decoding="async">
-              <img src="assets/images/library/batman.webp" width="334" height="501" alt="The Batman" loading="lazy" decoding="async">
-            </div>
-            <figcaption>Saved for later</figcaption>
-          </figure>
-          <figure>
-            <div class="reel">
-              <img src="assets/images/library/inception.webp" width="334" height="501" alt="Inception" loading="lazy" decoding="async">
-              <img src="assets/images/library/interstellar.webp" width="334" height="501" alt="Interstellar" loading="lazy" decoding="async">
-              <img src="assets/images/library/dark-knight.webp" width="334" height="501" alt="The Dark Knight" loading="lazy" decoding="async">
-            </div>
-            <figcaption>After watching</figcaption>
-          </figure>
+      <div id="poster-strip" class="strip" role="group" aria-label="Movie and TV posters" tabindex="0">
+        <div class="track">
+          <div class="reel">
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/dune.webp">
+              <img src="assets/images/library/dune-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/silo.webp">
+              <img src="assets/images/library/silo-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/coco.webp">
+              <img src="assets/images/library/coco-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/interstellar.webp">
+              <img src="assets/images/library/interstellar-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/rings.webp">
+              <img src="assets/images/library/rings-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/oppenheimer.webp">
+              <img src="assets/images/library/oppenheimer-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/spider-verse.webp">
+              <img src="assets/images/library/spider-verse-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/dark-knight.webp">
+              <img src="assets/images/library/dark-knight-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/bear.webp">
+              <img src="assets/images/library/bear-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/inception.webp">
+              <img src="assets/images/library/inception-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/batman.webp">
+              <img src="assets/images/library/batman-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/dune-part-two.webp">
+              <img src="assets/images/library/dune-part-two-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+            <picture>
+              <source media="(min-width: 90rem)" srcset="assets/images/library/blade-runner.webp">
+              <img src="assets/images/library/blade-runner-small.webp" width="180" height="270" alt="" loading="lazy">
+            </picture>
+          </div>
         </div>
-        <fieldset hidden>
-          <legend class="sr">Movie library</legend>
-          <div class="options">
-            <label><input type="radio" name="library" value="0" checked><span>Saved for later</span></label>
-            <label><input type="radio" name="library" value="1"><span>After watching</span></label>
-          </div>
-        </fieldset>
       </div>
-      <div class="wrap centered">
-        <h2 id="list-title">A watchlist for later</h2>
-        <p>When a friend recommends a movie, save it for your next movie night. You can also look back at what you’ve watched when it’s your turn to recommend something.</p>
+      <div class="wrap">
+        <button class="playback" type="button" aria-controls="poster-strip" hidden>Pause posters</button>
+      </div>
+      <div class="wrap story reverse">
+        <div>
+          <h2 id="list-title">From Explore to Seen</h2>
+          <p>Find a movie in Explore. Open its details to save it to your watchlist. Once you’ve watched it, mark it as seen.</p>
+        </div>
+        <div class="showcase movies">
+          <fieldset hidden>
+            <legend class="sr">Movie library examples</legend>
+            <div class="options">
+              <label><input type="radio" name="movies" value="0"><span>Explore</span></label>
+              <label><input type="radio" name="movies" value="1" checked><span>Details</span></label>
+              <label><input type="radio" name="movies" value="2"><span>Watchlist</span></label>
+              <label><input type="radio" name="movies" value="3"><span>Seen</span></label>
+            </div>
+          </fieldset>
+          <div class="panels">
+            <figure>
+              <div class="frame phone">
+                <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                <img src="assets/images/features/explore.webp" width="780" height="1696" alt="Browse movies and TV shows in Explore." srcset="assets/images/features/explore-390.webp 390w, assets/images/features/explore-600.webp 600w, assets/images/features/explore.webp 780w" sizes="(max-width: 43rem) min(54vw, 12.5rem), (max-width: 64rem) 23vw, 17.5rem" loading="lazy">
+              </div>
+              <figcaption>Explore</figcaption>
+            </figure>
+            <figure>
+              <div class="frame phone">
+                <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                <img src="assets/images/features/dune.webp" width="560" height="1218" alt="Dune: Part Two with synopsis, cast and watchlist controls." loading="lazy">
+              </div>
+              <figcaption>Details</figcaption>
+            </figure>
+            <figure>
+              <div class="frame phone">
+                <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                <img src="assets/images/features/watchlist-496.webp" width="496" height="1078" alt="Dune: Part Two is first in the movie watchlist." loading="lazy">
+              </div>
+              <figcaption>Watchlist</figcaption>
+            </figure>
+            <figure>
+              <div class="frame phone">
+                <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                <img src="assets/images/features/knight.webp" width="560" height="1218" alt="The Dark Knight marked as seen." loading="lazy">
+              </div>
+              <figcaption>Seen</figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="wrap progress chapter" id="watch-next" aria-labelledby="next-title">
+    <section class="wrap chapter story" id="watch-next" aria-labelledby="watch-next-title">
       <div>
-        <h2 id="next-title">Know where you left off</h2>
-        <p>Mark episodes as you watch them. Whether it’s been a week or a whole year, you’ll find the next episode of each saved show in Watch Next when it’s out.</p>
+        <h2 id="watch-next-title">Know where you left off</h2>
+        <p>Mark each episode as you finish it. When you come back, you’ll see which episode is next for each show as soon as it’s available.</p>
       </div>
-      <div class="episode-pair">
-        <figure>
-          <div class="frame folded">
-            <img src="assets/images/features/severance-400.webp"
-               srcset="assets/images/features/severance-400.webp 400w, assets/images/features/severance-760.webp 760w"
-               sizes="(min-width: 62rem) min(23vw, 21rem), (min-width: 40rem) 38vw, min(80vw, 19rem)" width="400" height="582" alt="Severance in progress with Season 1 episode controls." loading="lazy" decoding="async">
-          </div>
-          <figcaption>Severance in progress</figcaption>
-        </figure>
-        <figure>
-          <div class="frame folded">
-            <img src="assets/images/features/next-400.webp"
-               srcset="assets/images/features/next-400.webp 400w, assets/images/features/next-760.webp 760w"
-               sizes="(min-width: 62rem) min(23vw, 21rem), (min-width: 40rem) 38vw, min(80vw, 19rem)" width="400" height="582" alt="Watch Next lists In Perpetuity, Season 1, Episode 3 of Severance." loading="lazy" decoding="async">
-          </div>
-          <figcaption>Check Watch Next</figcaption>
-        </figure>
+      <div class="pair" tabindex="0" role="group" aria-label="Watch Next screenshots">
+        <div class="frame phone">
+          <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+          <img src="assets/images/features/series.webp" width="560" height="1218" alt="Severance season one with episode controls." loading="lazy">
+        </div>
+        <div class="frame phone">
+          <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+          <img src="assets/images/features/episodes.webp" width="560" height="1218" alt="Upcoming episodes for shows in progress, including Severance." loading="lazy">
+        </div>
       </div>
     </section>
-
     <div class="cinema">
       <section id="discover" class="wrap chapter" aria-labelledby="cast-title">
         <div class="centered">
@@ -187,119 +250,79 @@
           <p>Sometimes you finish a movie and want to see everything the lead has been in. Tap their name to explore their other roles.</p>
         </div>
         <div class="cast">
-          <img src="assets/images/features/movie-360.webp"
-               srcset="assets/images/features/movie-360.webp 360w, assets/images/features/movie-720.webp 720w"
-               sizes="(min-width: 48rem) min(28vw, 22rem), min(89vw, 22rem)" width="360" height="387" alt="The Batman in B.Roll." loading="lazy" decoding="async">
-          <img src="assets/images/features/cast-360.webp"
-               srcset="assets/images/features/cast-360.webp 360w, assets/images/features/cast-720.webp 720w"
-               sizes="(min-width: 48rem) min(28vw, 22rem), min(89vw, 22rem)" width="360" height="403" alt="Robert Pattinson plays Bruce Wayne in The Batman." loading="lazy" decoding="async">
-          <img src="assets/images/features/roles-360.webp"
-               srcset="assets/images/features/roles-360.webp 360w, assets/images/features/roles-720.webp 720w"
-               sizes="(min-width: 48rem) min(28vw, 22rem), min(89vw, 22rem)" width="360" height="444" alt="Robert Pattinson’s profile includes Harry Potter and the Goblet of Fire and Twilight." loading="lazy" decoding="async">
+          <img src="assets/images/features/film.webp" width="660" height="1133" alt="The Batman, synopsis and streaming services." loading="lazy">
+          <img src="assets/images/features/people.webp" width="660" height="1133" alt="Robert Pattinson and the cast of The Batman." loading="lazy">
+          <img src="assets/images/features/actor.webp" width="660" height="1133" alt="Robert Pattinson and his filmography." loading="lazy">
         </div>
       </section>
-      <section id="assistant" class="wrap chapter" aria-labelledby="assistant-title">
+
+      <section class="wrap chapter story reverse" id="assistant" aria-labelledby="assistant-title">
         <div>
-          <h2 id="assistant-title">Suggestions with Apple Intelligence</h2>
-          <p>Choose a genre and tell Assistant how much time you have. B.Roll searches online for movies and shows. When available, Apple Intelligence helps rank the results privately on your device.</p>
+          <h2 id="assistant-title">Find a movie for tonight</h2>
+          <p>Choose a genre and how much time you have. B.Roll searches TMDB online and checks the results against your library. Apple Intelligence can rank the matches on your device.</p>
           <a href="support/#assistant">How Assistant works</a>
+          <p class="note">Assistant works without Apple Intelligence. Ranking requires a compatible device with iOS 27 or iPadOS 27 or later and an available model that supports your language.</p>
         </div>
-        <figure>
-          <img src="assets/images/features/criteria-400.webp"
-               srcset="assets/images/features/criteria-400.webp 400w, assets/images/features/criteria-800.webp 800w"
-               sizes="(min-width: 62rem) min(24vw, 22rem), (min-width: 44rem) 43vw, min(88vw, 24rem)" width="400" height="388" alt="Movie and Sci-Fi selected in Assistant, with a choice of running times." loading="lazy" decoding="async">
-          <img src="assets/images/features/results-400.webp"
-               srcset="assets/images/features/results-400.webp 400w, assets/images/features/results-800.webp 800w"
-               sizes="(min-width: 62rem) min(24vw, 22rem), (min-width: 44rem) 43vw, min(88vw, 24rem)" width="400" height="515" alt="Suggestions include The Hunger Games: Catching Fire, Backrooms and Avatar: Fire and Ash." loading="lazy" decoding="async">
-          <figcaption>Example suggestion</figcaption>
-        </figure>
+        <div class="frame phone demo">
+          <video autoplay loop muted playsinline disablepictureinpicture width="600" height="1304"
+                 poster="assets/images/features/assistant-preview.webp" src="assets/video/assistant.mp4"
+                 aria-label="Assistant demo showing how to select movie preferences and find matches">
+            <a href="assets/video/assistant.mp4">Watch the Assistant demo</a>
+          </video>
+        </div>
       </section>
     </div>
-
-    <section id="artwork" class="wrap chapter" aria-labelledby="art-title">
-      <div class="centered">
-        <h2 id="art-title">Choose your favorite artwork</h2>
-        <p>Give a movie or show a different look. Choose a poster for a compact view or a landscape backdrop for a wider view.</p>
-      </div>
-      <div class="showcase artwork">
-        <div class="panels">
-          <figure>
-            <img src="assets/images/artwork/sunset-poster.webp" width="314" height="471" alt="Batman and Catwoman at sunset in a portrait poster." loading="lazy" decoding="async">
-            <img src="assets/images/artwork/sunset-backdrop.webp" width="582" height="327" alt="Batman and Catwoman at sunset in a landscape backdrop." loading="lazy" decoding="async">
-            <figcaption>Batman and Catwoman at sunset</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/images/artwork/rain-poster.webp" width="314" height="471" alt="Batman in red rain in a portrait poster." loading="lazy" decoding="async">
-            <img src="assets/images/artwork/rain-backdrop.webp" width="582" height="327" alt="Batman in red rain in a landscape backdrop." loading="lazy" decoding="async">
-            <figcaption>Batman in red rain</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/images/artwork/fire-poster.webp" width="314" height="471" alt="Batman walking away from a burning car in a portrait poster." loading="lazy" decoding="async">
-            <img src="assets/images/artwork/fire-backdrop.webp" width="582" height="327" alt="Batman walking away from a burning car in a landscape backdrop." loading="lazy" decoding="async">
-            <figcaption>Batman walking away from a burning car</figcaption>
-          </figure>
-        </div>
-        <fieldset hidden>
-          <legend>The Batman artwork preview</legend>
-          <div class="options">
-            <label><input type="radio" name="art" value="0" checked><span><img src="assets/images/artwork/sunset-poster.webp" width="314" height="471" alt="" loading="lazy" decoding="async"><span class="sr">Batman and Catwoman at sunset</span></span></label>
-            <label><input type="radio" name="art" value="1"><span><img src="assets/images/artwork/rain-poster.webp" width="314" height="471" alt="" loading="lazy" decoding="async"><span class="sr">Batman in red rain</span></span></label>
-            <label><input type="radio" name="art" value="2"><span><img src="assets/images/artwork/fire-poster.webp" width="314" height="471" alt="" loading="lazy" decoding="async"><span class="sr">Batman walking away from a burning car</span></span></label>
-          </div>
-        </fieldset>
-      </div>
-    </section>
 
     <section id="devices" class="chapter" aria-labelledby="devices-title">
       <div class="wrap">
         <div class="centered">
-          <h2 id="devices-title">Designed for <span>iPhone Duo</span> and iPad</h2>
-          <p>Unfold iPhone Duo to see more of your watchlist at a glance. On iPad, browse with the sidebar or open B.Roll alongside another app.</p>
+          <h2 id="devices-title">Designed for iPhone, <span>iPhone Duo</span> and iPad</h2>
+          <p>Unfold iPhone Duo for a wider view of a movie and its cast. On iPad, use the sidebar to move between Explore and your library.</p>
         </div>
         <div class="showcase devices">
           <fieldset hidden>
-            <legend class="sr">Compare layouts</legend>
+            <legend class="sr">Compare devices</legend>
             <div class="options">
-              <label><input type="radio" name="device" value="0"><span>iPhone</span></label>
-              <label><input type="radio" name="device" value="1"><span>iPhone Duo, folded</span></label>
-              <label><input type="radio" name="device" value="2" checked><span>iPhone Duo, open</span></label>
-              <label><input type="radio" name="device" value="3"><span>iPad</span></label>
+              <label><input type="radio" name="devices" value="0"><span>iPhone</span></label>
+              <label><input type="radio" name="devices" value="1" checked><span>iPhone Duo</span></label>
+              <label><input type="radio" name="devices" value="2"><span>iPad</span></label>
             </div>
           </fieldset>
           <div class="panels">
             <figure>
-              <div class="frame phone">
-                <img class="bezel" src="assets/images/devices/phone-frame.webp" loading="lazy" width="446" height="911" alt="">
-                <img src="assets/images/devices/phone-360.webp"
-                     srcset="assets/images/devices/phone-360.webp 360w, assets/images/devices/phone-720.webp 720w"
-                     sizes="(max-width: 46rem) min(45vw, 13.5rem), 17rem" width="360" height="783" alt="Three movies across and navigation below the watchlist." loading="lazy" decoding="async">
+              <div class="pair" tabindex="0" role="group" aria-label="iPhone screenshots">
+                <div class="frame phone">
+                  <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                  <img src="assets/images/features/genres.webp" width="520" height="1131" alt="Browse movies by genre." loading="lazy">
+                </div>
+                <div class="frame phone">
+                  <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                  <img src="assets/images/features/batman-details.webp" width="520" height="1131" alt="The Batman movie details." loading="lazy">
+                </div>
+                <div class="frame phone">
+                  <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+                  <img src="assets/images/features/tv-watchlist.webp" width="520" height="1131" alt="TV shows saved to the watchlist." loading="lazy">
+                </div>
               </div>
               <figcaption>iPhone</figcaption>
             </figure>
             <figure>
-              <div class="frame folded">
-                <img class="bezel" src="assets/images/devices/folded-frame.webp" loading="lazy" width="520" height="725" alt="">
-                <img src="assets/images/devices/folded-400.webp"
-                     srcset="assets/images/devices/folded-400.webp 400w, assets/images/devices/folded-760.webp 760w, assets/images/devices/folded-1080.webp 1080w"
-                     sizes="(max-width: 46rem) min(65vw, 19.5rem), 24rem" width="400" height="582" alt="Three movies across with controls at the side." loading="lazy" decoding="async">
+              <div class="duo">
+                <div class="frame folded">
+                  <img src="assets/images/devices/folded-frame.webp" width="520" height="725" alt="" class="bezel" loading="lazy">
+                  <img src="assets/images/devices/compact.webp" width="560" height="815" alt="Oppenheimer details on folded iPhone Duo." loading="lazy">
+                </div>
+                <div class="frame open">
+                  <img src="assets/images/devices/open-frame.webp" width="1021" height="742" alt="" class="bezel" loading="lazy">
+                  <img src="assets/images/devices/regular.webp" width="1280" height="900" alt="Oppenheimer details on open iPhone Duo." loading="lazy">
+                </div>
               </div>
-              <figcaption>iPhone Duo, folded</figcaption>
-            </figure>
-            <figure>
-              <div class="frame open">
-                <img class="bezel" src="assets/images/devices/open-frame.webp" loading="lazy" width="1021" height="742" alt="">
-                <img src="assets/images/devices/open-760.webp"
-                     srcset="assets/images/devices/open-760.webp 760w, assets/images/devices/open-1440.webp 1440w, assets/images/devices/open-2080.webp 2080w"
-                     sizes="min(82vw, 52rem)" width="760" height="535" alt="Seven movies across the open display with controls on the right." loading="lazy" decoding="async">
-              </div>
-              <figcaption>iPhone Duo, open</figcaption>
+              <figcaption>iPhone Duo</figcaption>
             </figure>
             <figure>
               <div class="frame ipad">
-                <img class="bezel" src="assets/images/devices/ipad-frame.webp" loading="lazy" width="1405" height="1078" alt="">
-                <img src="assets/images/devices/ipad-840.webp"
-                     srcset="assets/images/devices/ipad-840.webp 840w, assets/images/devices/ipad-1680.webp 1680w"
-                     sizes="min(82vw, 49rem)" width="840" height="630" alt="A wider watchlist with navigation at the top." loading="lazy" decoding="async">
+                <img src="assets/images/devices/ipad-frame.webp" width="1405" height="1078" alt="" class="bezel" loading="lazy">
+                <img src="assets/images/devices/sidebar.webp" width="1700" height="1275" alt="Explore with the iPad sidebar open." loading="lazy">
               </div>
               <figcaption>iPad</figcaption>
             </figure>
@@ -308,50 +331,50 @@
       </div>
     </section>
 
-    <section id="accessibility" class="wrap chapter" aria-labelledby="access-title">
-      <div class="reading">
-        <div>
-          <h2 id="access-title">Make the details easier to read</h2>
-          <p>Increase the text size or use VoiceOver to hear what’s on screen. B.Roll is available in nine languages, including Arabic and Japanese.</p>
-          <a href="support/#languages">See all languages</a>
-        </div>
-        <div class="profiles">
-          <figure>
-            <img src="assets/images/features/standard.webp" width="446" height="911" alt="Anne Hathaway’s profile at the standard text size." loading="lazy" decoding="async">
-            <figcaption>Standard text</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/images/features/larger.webp" width="446" height="911" alt="The age and place of birth appear in larger type." loading="lazy" decoding="async">
-            <figcaption>Larger Text</figcaption>
-          </figure>
-          <figure>
-            <img src="assets/images/features/opaque.webp" width="446" height="911" alt="An opaque background behind the bottom navigation." loading="lazy" decoding="async">
-            <figcaption>Reduce Transparency</figcaption>
-          </figure>
-        </div>
+    <section class="wrap chapter story reverse" id="widgets" aria-labelledby="widgets-title">
+      <div>
+        <h2 id="widgets-title">Your watchlist on the Home Screen</h2>
+        <p>See which episode comes next with Watch Next, or browse saved movies in the Movie Watchlist widget. For a surprise, ask Siri to pick something from your watchlist.</p>
+        <p class="note">Siri shortcuts require iOS 26 or iPadOS 26 or later. Availability varies by language and settings.</p>
+        <a href="support/#widgets">Widgets and shortcuts</a>
       </div>
-      <div class="languages">
-        <figure>
-          <img src="assets/images/features/arabic.webp" width="520" height="725" alt="Right-to-left details for Spider-Man." loading="lazy" decoding="async">
-          <figcaption>Arabic</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/images/features/japanese-520.webp"
-               srcset="assets/images/features/japanese-520.webp 520w, assets/images/features/japanese-1021.webp 1021w"
-               sizes="(min-width: 40rem) min(57vw, 42rem), 89vw" width="520" height="378" alt="Spirited Away details in Japanese." loading="lazy" decoding="async">
-          <figcaption>Japanese</figcaption>
-        </figure>
+      <div class="frame phone">
+        <img src="assets/images/devices/phone-frame.webp" width="446" height="911" alt="" class="bezel" loading="lazy">
+        <img src="assets/images/features/home-widgets.webp" width="600" height="1304" alt="B.Roll widgets showing upcoming episodes and movies on the Home Screen." loading="lazy">
       </div>
     </section>
 
-    <section id="privacy" class="chapter" aria-labelledby="privacy-title">
-      <div class="wrap centered">
-        <h2 id="privacy-title">No account needed</h2>
-        <p>B.Roll saves your library on your device. With iCloud, you can sync saved titles and viewing progress between devices that use the same Apple Account.</p>
-        <a href="privacy/">Read the privacy policy</a>
+    <section class="wrap chapter story" id="accessibility" aria-labelledby="accessibility-title">
+      <div>
+        <h2 id="accessibility-title">Accessibility in B.Roll</h2>
+        <p>Use Dynamic Type to enlarge text and Reduce Transparency to make navigation easier to read. Turn on Reduce Motion to limit animations. VoiceOver reads screen content aloud, and Voice Control lets you navigate by speaking.</p>
+        <p class="note">Available in nine languages. <a href="support/#languages">See all languages</a></p>
+      </div>
+      <div class="showcase reading">
+        <fieldset hidden>
+          <legend class="sr">Display settings</legend>
+          <div class="options">
+            <label><input type="radio" name="reading" value="0" checked><span>Standard</span></label>
+            <label><input type="radio" name="reading" value="1"><span>Larger text</span></label>
+            <label><input type="radio" name="reading" value="2"><span>Reduce transparency</span></label>
+          </div>
+        </fieldset>
+        <div class="panels">
+          <figure>
+            <img src="assets/images/features/standard.webp" width="446" height="911" alt="Anne Hathaway’s profile at the standard text size." loading="lazy">
+            <figcaption>Standard</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/features/larger.webp" width="446" height="911" alt="The age and place of birth appear in larger type." loading="lazy">
+            <figcaption>Larger text</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/features/opaque.webp" width="446" height="911" alt="An opaque background behind the bottom navigation." loading="lazy">
+            <figcaption>Reduce transparency</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
-
     <section id="faq" class="wrap chapter" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
       <div>
@@ -371,7 +394,7 @@
           <summary>Can I see where something is streaming?</summary>
           <p>Yes. Open a movie or show to check for services in your region. Listings can change, so check the service before you subscribe.</p>
         </details>
-        <details>
+        <details id="privacy">
           <summary>How is my data handled?</summary>
           <p>You don’t need a B.Roll account. It stores your library on your device and can sync it through iCloud. It also makes online requests for information such as search results and posters. <a href="privacy/">Read the privacy policy</a></p>
         </details>
@@ -379,34 +402,32 @@
       </div>
     </section>
 
-    <section id="download" aria-labelledby="download-title">
-      <img src="assets/icons/b-roll-256.webp" alt="" width="112" height="112" loading="lazy">
-      <h2 id="download-title">B.Roll</h2>
-      <a class="action" href="https://apps.apple.com/app/id6751709573">Download on the App Store</a>
-    </section>
   </main>
 
   <footer id="footer">
     <div class="wrap">
-      <div class="foot-top">
-        <a class="brand" href="./">B.Roll</a>
-        <nav aria-label="Footer">
-          <div>
-            <a href="#faq">FAQ</a>
-            <a href="support/">Support</a>
-            <a href="support/#contact">Contact</a>
-          </div>
-          <div>
-            <a href="privacy/">Privacy</a>
-            <a href="https://emanueleagosta.github.io/portfolio/">Developer portfolio</a>
-            <a href="#credits">Credits</a>
-          </div>
-        </nav>
-      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="./" aria-label="B.Roll home"><img src="assets/icons/b-roll-256.webp" width="64" height="64" loading="lazy" alt=""></a>
+        <div>
+          <h2>About</h2>
+          <a id="download" href="https://apps.apple.com/app/id6751709573">App Store</a>
+          <a href="https://emanueleagosta.github.io/portfolio/">Emanuele Agosta</a>
+        </div>
+        <div>
+          <h2>Support</h2>
+          <a href="support/">Help center</a>
+          <a href="support/#contact">Contact</a>
+        </div>
+        <div>
+          <h2>Privacy &amp; credits</h2>
+          <a href="privacy/">Privacy policy</a>
+          <a href="#credits">Data sources</a>
+        </div>
+      </nav>
       <div id="credits" tabindex="-1">
         <img src="assets/badges/tmdb.svg" width="100" height="13" loading="lazy" alt="TMDB">
         <div>
-          <p>B.Roll by Emanuele Agosta. Movie and TV information and artwork from TMDB. Streaming availability from JustWatch via TMDB.</p>
+          <p>Movie and TV information and artwork from TMDB. Streaming availability from JustWatch via TMDB.</p>
           <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         </div>
       </div>
