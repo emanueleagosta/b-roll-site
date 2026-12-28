@@ -410,17 +410,11 @@ main { overflow-x: clip; }
   .story::before {
     background: radial-gradient(ellipse 32% 35% at 50% 64%, var(--glow), transparent);
   }
-  .story > div:first-child { margin-inline: auto; text-align: center; text-wrap: balance; }
-  .story p { text-wrap: balance; }
-  .story h2 { margin-inline: auto; max-width: 23ch; }
+  .story > div:first-child { text-align: start; max-width: 53ch; }
+  .story p, .story h2 { text-wrap: pretty; }
+  .story h2 { max-width: 23ch; }
+  .devices.interactive figure[inert] { display: none; }
 }
-@media (max-width: 36rem) {
-  .cast { flex-wrap: wrap; }
-  .cast img { width: min(45%, 17rem); }
-  .cast img:first-child { width: min(72%, 18rem); margin: 0 15%; }
-  .cast img:last-child { margin: 0; }
-}
-
 .devices { margin-top: 1.65rem; gap: 2rem; }
 #devices { background: radial-gradient(ellipse 65% 48% at 50% 52%, #232d30, transparent); }
 #devices h2 span { display: inline-block; }
@@ -432,12 +426,6 @@ main { overflow-x: clip; }
 .duo .open { width: 65%; }
 .devices .ipad { max-width: 51rem; }
 .devices .panels > figure { display: grid; align-items: center; }
-@media (max-width: 41rem) {
-  .duo { flex-direction: column; }
-  .devices .duo { align-items: center; gap: 1rem; }
-  .duo .folded { width: 59%; }
-  .duo .open { width: 100%; }
-}
 @media (max-width: 59rem) {
   .options label > span { padding-inline: .6rem; }
   .reading .options, .movies .options {
@@ -499,19 +487,40 @@ main { overflow-x: clip; }
 .demo video { height: auto; display: block; }
 
 @media (max-width: 46rem) {
-  .devices .pair {
-    justify-content: flex-start;
-    padding-inline: max(0px, (100% - var(--handset)) / 2);
-    scrollbar-width: thin;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-  }
-  .devices .phone { scroll-snap-align: center; }
+  :root { --handset: min(76vw, 18rem); }
+  .hero-device { width: clamp(13rem, 60vw, 16rem); }
 
-}
-@media (max-width: 31rem) {
-  #watch-next .pair { gap: .75rem; }
-  #watch-next .phone { flex-basis: calc(50% - .375rem); }
+  .reading .options, .movies .options { border-radius: var(--round); }
+  .options { padding: .2rem; gap: .125rem; }
+  .options label > span { padding: .375rem .75rem; min-height: 2.25rem; }
+  .options input { inset-block: -.25rem; height: calc(100% + .5rem); }
+  .strip { scrollbar-width: none; }
+  :is(.strip, .pair, .cast, .duo)::-webkit-scrollbar { display: none; }
+
+  .pair, .cast, .devices .duo {
+    --edge: max(var(--gutter), env(safe-area-inset-left), env(safe-area-inset-right));
+    min-width: 0;
+    margin-inline: calc(-1 * var(--edge));
+    padding: 1rem var(--edge);
+    gap: 1rem;
+    justify-content: safe center;
+    overflow-x: auto;
+    scroll-padding-inline: var(--edge);
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    width: auto;
+  }
+  .pair .phone, .cast img {
+    flex: 0 0 min(76%, 18rem);
+    scroll-snap-align: start;
+  }
+  .cast img:first-child, .cast img:last-child { margin-block: 0; }
+  .devices .duo { align-items: center; }
+  .duo .folded { flex: 0 0 min(68%, 18rem); scroll-snap-align: start; }
+  .duo .open { flex: 0 0 100%; scroll-snap-align: start; }
+  :is(.pair, .cast, .duo):not(:focus-visible) {
+    mask-image: linear-gradient(to right, transparent, black .875rem, black calc(100% - .875rem), transparent);
+  }
 }
 main :is(.story, #faq, .import) a {
   font-size: .8125rem;
